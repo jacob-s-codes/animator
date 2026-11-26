@@ -1,0 +1,3 @@
+Describe your extension(s) here before implementing them.
+
+Extension: The extension is an infinite scrolling platformer where users press the space bar to jump upwards to avoid triangle shaped spikes. The game is infinitely continuous until the player dies by making contact with any of the red triangle shapes. A button exists that says "play game" to begin playing and a reset button appears once the player dies. The main player is in the shape of a square and the ground is a horizontal line containing red spikes.
